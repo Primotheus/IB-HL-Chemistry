@@ -1,0 +1,27 @@
+SPECTROPHOTOMETER CALIBRATION ANALYSIS
+=============================================
+
+Measurement wavelength: 628 nm
+Concentration basis: Relative % of Stock A
+
+LINEAR REGRESSION
+-------------------------
+Equation: A = -0.018011C +0.595826
+Slope: -0.01801084
+Intercept: 0.59582604
+R-squared: 0.06496792
+
+INTERPRETATION
+-------------------------
+R-squared describes how closely the experimental data fit the linear regression model.
+It does not independently prove that the calibration is accurate or that the relationship is linear throughout other concentration ranges.
+
+DATA POINTS
+-------------------------
+Standard 1: Concentration = 1%, Absorbance = 0.973265, Predicted = 0.577815, Residual = 0.395450
+Standard 2: Concentration = 2%, Absorbance = 0.293516, Predicted = 0.559804, Residual = -0.266288
+Standard 3: Concentration = 3%, Absorbance = 0.470682, Predicted = 0.541794, Residual = -0.071111
+Standard 4: Concentration = 4%, Absorbance = 0.353515, Predicted = 0.523783, Residual = -0.170268
+Standard 5: Concentration = 5%, Absorbance = 0.515408, Predicted = 0.505772, Residual = 0.009636
+Standard 6: Concentration = 7%, Absorbance = 0.483905, Predicted = 0.469750, Residual = 0.014155
+Standard 7: Concentration = 10%, Absorbance = 0.504144, Predicted = 0.415718, Residual = 0.088427

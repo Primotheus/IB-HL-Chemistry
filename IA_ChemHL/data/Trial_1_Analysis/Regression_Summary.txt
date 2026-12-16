@@ -1,15 +1,20 @@
 SPECTROPHOTOMETER CALIBRATION ANALYSIS
 =============================================
 
-Measurement wavelength: 628 nm
-Concentration basis: Relative % of Stock A
+Calibration absorbance: Each standard's own peak absorbance (wavelength may differ slightly between standards)
+Peak search range: 400-700 nm
+Number of standards: 7
+Concentration basis: Relative concentration (% of Stock A)
 
 LINEAR REGRESSION
 -------------------------
-Equation: A = 0.097994C -0.010672
-Slope: 0.09799382
-Intercept: -0.01067175
-R-squared: 0.99489656
+Equation: A = 0.098000C - 0.010381
+Slope: 0.09800025  (SE: 0.00318642)
+Intercept: -0.01038069  (SE: 0.01720159)
+R-squared: 0.99474187
+Standard error of regression: 0.02420718
+LOD (3.3 s/slope): 0.8151 %
+LOQ (10 s/slope): 2.4701 %
 
 INTERPRETATION
 -------------------------
@@ -18,10 +23,10 @@ It does not independently prove that the calibration is accurate or that the rel
 
 DATA POINTS
 -------------------------
-Standard 1: Concentration = 1%, Absorbance = 0.085717, Predicted = 0.087322, Residual = -0.001605
-Standard 2: Concentration = 2%, Absorbance = 0.183305, Predicted = 0.185316, Residual = -0.002011
-Standard 3: Concentration = 3%, Absorbance = 0.280545, Predicted = 0.283310, Residual = -0.002765
-Standard 4: Concentration = 4%, Absorbance = 0.366555, Predicted = 0.381304, Residual = -0.014749
-Standard 5: Concentration = 5%, Absorbance = 0.480066, Predicted = 0.479297, Residual = 0.000768
-Standard 6: Concentration = 7%, Absorbance = 0.720130, Predicted = 0.675285, Residual = 0.044845
-Standard 7: Concentration = 10%, Absorbance = 0.944782, Predicted = 0.969266, Residual = -0.024484
+Standard 1: Concentration = 1%, Absorbance = 0.086100, Predicted = 0.087620, Residual = -0.001520
+Standard 2: Concentration = 2%, Absorbance = 0.183305, Predicted = 0.185620, Residual = -0.002314
+Standard 3: Concentration = 3%, Absorbance = 0.281076, Predicted = 0.283620, Residual = -0.002544
+Standard 4: Concentration = 4%, Absorbance = 0.366555, Predicted = 0.381620, Residual = -0.015065
+Standard 5: Concentration = 5%, Absorbance = 0.480393, Predicted = 0.479621, Residual = 0.000772
+Standard 6: Concentration = 7%, Absorbance = 0.721132, Predicted = 0.675621, Residual = 0.045511
+Standard 7: Concentration = 10%, Absorbance = 0.944782, Predicted = 0.969622, Residual = -0.024839
