@@ -1,0 +1,30 @@
+SPECTROPHOTOMETER CALIBRATION ANALYSIS
+=============================================
+
+Calibration absorbance: Each standard's own peak absorbance (wavelength may differ slightly between standards)
+Peak search range: 400-700 nm
+Number of standards: 5
+Concentration basis: Relative concentration (% of Stock A)
+
+LINEAR REGRESSION
+-------------------------
+Equation: A = 0.008787C + 0.070149
+Slope: 0.00878686  (SE: 0.00077390)
+Intercept: 0.07014895  (SE: 0.05133477)
+R-squared: 0.97725774
+Standard error of regression: 0.04894578
+LOD (3.3 s/slope): 18.3821 %
+LOQ (10 s/slope): 55.7034 %
+
+INTERPRETATION
+-------------------------
+R-squared describes how closely the experimental data fit the linear regression model.
+It does not independently prove that the calibration is accurate or that the relationship is linear throughout other concentration ranges.
+
+DATA POINTS
+-------------------------
+Standard 1: Concentration = 20%, Absorbance = 0.214509, Predicted = 0.245886, Residual = -0.031377
+Standard 2: Concentration = 40%, Absorbance = 0.415351, Predicted = 0.421623, Residual = -0.006272
+Standard 3: Concentration = 60%, Absorbance = 0.662860, Predicted = 0.597360, Residual = 0.065500
+Standard 4: Concentration = 80%, Absorbance = 0.786423, Predicted = 0.773098, Residual = 0.013325
+Standard 5: Concentration = 100%, Absorbance = 0.907659, Predicted = 0.948835, Residual = -0.041176

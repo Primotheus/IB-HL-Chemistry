@@ -1,0 +1,6 @@
+Sample,Wavelength used (nm),Absorbance,Concentration (%),Std. error (%),Range check,Calibration file
+Sample 1,697.2,0.411504101565383,131.59564241106338,8.23192973075295,Above highest standard,Analysis_Results.csv
+Sample 2,697.2,0.3757928654394278,122.70675450328628,7.721046906554902,Above highest standard,Analysis_Results.csv
+Sample 3,697.2,0.4902982694764501,151.2083078443664,9.463799856075381,Above highest standard,Analysis_Results.csv
+Sample 4,697.2,0.4519682448708286,141.66757699371752,8.848912995681625,Above highest standard,Analysis_Results.csv
+Sample 5,697.2,0.5150430698619155,157.3675389656565,9.873853462192756,Above highest standard,Analysis_Results.csv
